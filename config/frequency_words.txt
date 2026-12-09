@@ -60,3 +60,9 @@
 
 [小红书/抖音]
 /小红书|抖音/ => 小红书/抖音
+
+[DeepSeek]
+/DeepSeek|深度求索/i => DeepSeek
+
+[AI]
+/(?<![a-zA-Z])ai(?![a-zA-Z])/i => AI
